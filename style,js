@@ -1,0 +1,38 @@
+// Logique pour le menu mobile
+document.getElementById('menu-button').addEventListener('click', function() {
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenu.classList.toggle('hidden');
+});
+
+// Logique de soumission de formulaire (Simulée pour une demande de contact)
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const formMessage = document.getElementById('form-message');
+    
+    // Masquer les messages précédents
+    formMessage.classList.add('hidden');
+    formMessage.classList.remove('text-red-500', 'bg-red-100', 'text-green-600', 'bg-green-100');
+
+    // Afficher le message de succès simulé
+    formMessage.classList.remove('hidden');
+    formMessage.classList.add('text-green-600', 'bg-green-100');
+    formMessage.textContent = "Demande envoyée ! Nous vous répondrons dans les plus brefs délais.";
+
+    // Réinitialiser le formulaire après 5 secondes
+    setTimeout(() => {
+        this.reset();
+        formMessage.classList.add('hidden');
+    }, 5000);
+});
+
+// Logique pour masquer le menu mobile après un clic sur un lien d'ancrage
+document.querySelectorAll('a[href^="#"]').forEach(item => {
+    item.addEventListener('click', () => {
+        const mobileMenu = document.getElementById('mobile-menu');
+        // Vérifie si le menu mobile est visible
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+            // Le masque
+            mobileMenu.classList.add('hidden');
+        }
+    });
+});

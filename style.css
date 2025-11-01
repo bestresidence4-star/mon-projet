@@ -1,0 +1,45 @@
+/* Variables de couleur */
+:root {
+    --main-blue: #2563EB; /* Un bleu plus vif pour les accents */
+    --main-blue-light: #3B82F6; /* Une version plus claire pour le hover */
+    --yellow-accent: #FBBF24; /* Un jaune pour les accents */
+}
+
+/* Classes utilitaires pour les couleurs (Tailwind ne couvre pas tout) */
+.main-color {
+    color: var(--main-blue);
+}
+
+.bg-main {
+    background-color: var(--main-blue);
+}
+
+.hover\:bg-main-light:hover {
+    background-color: var(--main-blue-light);
+}
+
+/* Style de la bannière (Hero Section) - MODIFIÉ */
+.hero-bg {
+    /* Utilisation de votre image terrasse.jpg comme fond */
+    background-image: url(images/Terrasse.jpg); 
+    background-size: cover; /* Assure que l'image couvre toute la section */
+    background-position: center; /* Centre l'image */
+    background-repeat: no-repeat; /* Empêche l'image de se répéter */
+    /* Vous pouvez ajouter un overlay ici si le texte n'est pas assez lisible
+       Exemple : linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('terrasse.jpg') 
+       Mais vous avez déjà un overlay noir dans le HTML, donc pas nécessaire ici.
+    */
+}
+
+
+/* Styles généraux du corps pour une meilleure lisibilité */
+body {
+    font-family: 'Inter', sans-serif; /* Utilisation d'une police moderne */
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Styles pour les titres (optionnel, pour affiner le design) */
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif; /* Une police plus audacieuse pour les titres */
+}

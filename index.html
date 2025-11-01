@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEST RESIDENCE BOUAKÉ - Votre Séjour Idéal</title>
+    <!-- Chargement de Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lien vers le fichier CSS externe -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BLOC HTML : Barre de Navigation (Header) -->
+    <header class="bg-white shadow-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-extrabold main-color tracking-tight">BEST RESIDENCE <span class="text-yellow-500">BKE</span></a>
+                </div>
+                <!-- Liens de Navigation (Desktop) - ORDRE MIS À JOUR -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#accueil" class="text-gray-600 hover:text-blue-700 transition duration-300 font-medium">Accueil</a>
+                    <a href="#galerie" class="text-gray-600 hover:text-blue-700 transition duration-300 font-medium">Galerie</a>
+                    <a href="#tarifs" class="text-gray-600 hover:text-blue-700 transition duration-300 font-medium">Tarifs</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-700 transition duration-300 font-medium">Contact</a>
+                    <a href="#contact" class="px-5 py-2 text-white bg-main rounded-full shadow-lg hover:bg-main-light transition duration-300 transform hover:scale-105">Réserver Maintenant</a>
+                </nav>
+                <!-- Bouton Menu Mobile -->
+                <div class="md:hidden">
+                    <button id="menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-700">
+                        <!-- Icône Hamburger -->
+                        <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Mobile (caché par défaut) - ORDRE MIS À JOUR -->
+        <div class="hidden md:hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#accueil" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Accueil</a>
+                <a href="#galerie" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Galerie</a>
+                <a href="#tarifs" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Tarifs</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-gray-50">Contact</a>
+                <a href="#contact" class="block w-full text-center px-4 py-2 mt-2 text-white bg-main rounded-lg shadow-md hover:bg-main-light">Réserver Maintenant</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Héro -->
+        <section id="accueil" class="hero-bg h-[65vh] md:h-[75vh] flex items-center justify-center text-center">
+            <div class="bg-black bg-opacity-50 p-8 md:p-12 rounded-xl max-w-4xl mx-4 backdrop-blur-sm">
+                <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-4 drop-shadow-lg">
+                    BEST RESIDENCE BOUAKÉ
+                </h1>
+                <p class="text-lg sm:text-xl text-gray-200 mb-8 drop-shadow-md">
+                    Votre séjour de rêve : Confort, qualité et petit-déjeuner inclus. Réservez votre chambre dès aujourd'hui !
+                </p>
+                <a href="#tarifs" class="inline-block px-10 py-4 text-lg font-semibold main-color bg-yellow-400 rounded-full shadow-2xl transform hover:scale-105 transition duration-300 ease-in-out">
+                    Voir les Tarifs des Chambres
+                </a>
+            </div>
+        </section>
+
+        <!-- Section Services Clés (Faits Saillants) -->
+        <section class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl font-bold text-center text-gray-800 mb-12">Nos Engagements Qualité</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service 1 : Climatisation -->
+                    <div class="text-center p-6 bg-blue-50 rounded-xl shadow-lg border-t-4 border-blue-600">
+                        <svg class="w-12 h-12 text-blue-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Climatisation Totale</h3>
+                        <p class="text-gray-600">Un confort thermique optimal dans toutes nos chambres, jour et nuit.</p>
+                    </div>
+                    <!-- Service 2 : Petit-déjeuner -->
+                    <div class="text-center p-6 bg-blue-50 rounded-xl shadow-lg border-t-4 border-blue-600">
+                        <svg class="w-12 h-12 text-blue-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">nettoyage quotidien</h3>
+                        <p class="text-gray-600">offre de nettoyage quotidien pour un séjour impeccable.</p>
+                    </div>
+                    <!-- Service 3 : WiFi -->
+                    <div class="text-center p-6 bg-blue-50 rounded-xl shadow-lg border-t-4 border-blue-600">
+                        <svg class="w-12 h-12 text-blue-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-2">Connexion Internet Rapide</h3>
+                        <p class="text-gray-600">Restez connecté grâce à notre connexion Wi-Fi haut débit, gratuite pour les clients.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Galerie (NOUVEL EMPLACEMENT) -->
+        <section id="galerie" class="py-16 bg-white text-center">
+            <h2 class="text-4xl font-extrabold text-gray-800 mb-4">Galerie Photos</h2>
+            <p class="text-gray-600 mb-12">Photos de nos chambres et espaces communs (À venir).</p>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <img src="images/chambre principal.jpg" alt="Photo de la résidence" class="w-full h-auto rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.02] object-cover">
+                    <img src="images/cuisine.jpg" alt="cuisine" class="w-full h-auto rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.02] object-cover">
+                    <img src="images/douche.jpg" alt="Photo de la douche" class="w-full h-auto rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.02] object-cover">
+                    <img src="images/Terrasse.jpg" alt="Photo de la terrasse" class="w-full h-auto rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-[1.02] object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Tarifs des Chambres (NOUVEL EMPLACEMENT) -->
+        <section id="tarifs" class="py-16 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-extrabold text-center text-gray-800 mb-4">Nos Tarifs Par Nuit</h2>
+                <p class="text-center text-gray-600 mb-12">Choisissez la chambre qui convient le mieux à vos besoins et votre budget.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Carte Chambre 1 : Standard (15 000 F CFA) -->
+                    <div class="bg-white rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.03] transition duration-300 ease-in-out border-b-8 border-yellow-400">
+                        <img src="https://placehold.co/600x400/9ca3af/ffffff?text=Chambre+Standard" alt="Chambre Standard" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Chambre Standard</h3>
+                            <p class="text-gray-500 mb-4">Fonctionnelle et confortable, idéale pour un court séjour.</p>
+                            <ul class="space-y-1 text-sm mb-4 text-gray-700">
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Grand lit</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Climatisation</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Salle de bain privée</li>
+                            </ul>
+                            <div class="flex justify-between items-end mt-4">
+                                <span class="text-xl font-semibold text-gray-500">Tarif/Nuit</span>
+                                <span class="text-3xl font-extrabold text-green-600">15 000 F CFA</span>
+                            </div>
+                            <a href="https://wa.me/2250778653698?text=Je%20souhaite%20r%C3%A9server%20une%20chambre%20Standard%20%C3%A0%2015000%20F%20CFA." target="_blank" class="mt-6 block w-full py-3 bg-main text-white font-semibold rounded-lg hover:bg-main-light transition duration-300 text-center">
+                                Réserver
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Carte Chambre 2 : Supérieure (25000 F CFA) -->
+                    <div class="bg-white rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.03] transition duration-300 ease-in-out border-b-8 border-blue-600">
+                        <img src="https://placehold.co/600x400/3b82f6/ffffff?text=Chambre+Supérieure" alt="Chambre Supérieure" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Chambre Supérieure</h3>
+                            <p class="text-gray-500 mb-4">Plus spacieuse et équipée d'un coin salon.</p>
+                            <ul class="space-y-1 text-sm mb-4 text-gray-700">
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Lit Queen-Size</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> table à manger</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Télévision écran plat</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Salle de bain privative</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Cuisine</li>
+                            </ul>
+                            <div class="flex justify-between items-end mt-4">
+                                <span class="text-xl font-semibold text-gray-500">Tarif/Nuit</span>
+                                <span class="text-3xl font-extrabold text-green-600">25000 F CFA</span>
+                            </div>
+                            <a href="https://wa.me/2250778653698?text=Je%20souhaite%20r%C3%A9server%20une%20chambre%20Sup%C3%A9rieure%20%C3%A0%2022500%20F%20CFA." target="_blank" class="mt-6 block w-full py-3 bg-main text-white font-semibold rounded-lg hover:bg-main-light transition duration-300 text-center">
+                                Réserver
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Carte Chambre 3 : Suite Prestige (30 000 F CFA) -->
+                    <div class="bg-white rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.03] transition duration-300 ease-in-out border-b-8 border-red-500">
+                        <div class="relative">
+                            <img src="https://placehold.co/600x400/ef4444/ffffff?text=Suite+Prestige" alt="Suite Prestige" class="w-full h-48 object-cover">
+                            <span class="absolute top-2 right-2 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">TOP VENTE</span>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Suite Prestige</h3>
+                            <p class="text-gray-500 mb-4">Le luxe ultime avec une chambre séparée et un grand salon privé.</p>
+                            <ul class="space-y-1 text-sm mb-4 text-gray-700">
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Lit King-Size</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span>  Terrasse</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Jacuzzi</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Salle de bain privative</li>
+                                <li class="flex items-center"><span class="main-color mr-2 text-lg">•</span> Cuisine</li>
+                                
+                            </ul>
+                            <div class="flex justify-between items-end mt-4">
+                                <span class="text-xl font-semibold text-gray-500">Tarif/Nuit</span>
+                                <span class="text-3xl font-extrabold text-green-600">30000 F CFA</span>
+                            </div>
+                            <a href="https://wa.me/2250778653698?text=Je%20souhaite%20r%C3%A9server%20la%20Suite%20Prestige%20%C3%A0%2030000%20F%20CFA." target="_blank" class="mt-6 block w-full py-3 bg-main text-white font-semibold rounded-lg hover:bg-main-light transition duration-300 text-center">
+                                Réserver
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact/Formulaire -->
+        <section id="contact" class="py-16 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-2 lg:gap-12">
+                    <!-- Informations de Contact CLICQUABLES -->
+                    <div class="mb-10 lg:mb-0 p-8 bg-white rounded-xl shadow-2xl border-l-4 border-main">
+                        <h2 class="text-3xl font-bold text-gray-800 mb-4 main-color">Contact Direct</h2>
+                        <p class="text-gray-600 mb-6">Réservez facilement ou demandez des informations complémentaires en un clic.</p>
+                        
+                        <div class="space-y-6">
+                            <!-- Adresse -->
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 main-color mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Localisation</p>
+                                    <!-- ADRESSE CONFIRMÉE -->
+                                    <p class="text-gray-600">Bouaké, Air France, Socopao</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Email Cliquable -->
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 main-color mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Email</p>
+                                    <!-- EMAIL CONFIRMÉ -->
+                                    <a href="mailto:bestresidence4@gmail.com" class="text-gray-600 hover:text-blue-700 transition duration-200">bestresidence4@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <!-- Appel Direct Cliquable -->
+                            <div class="flex items-start">
+                                <svg class="w-6 h-6 main-color mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                <div>
+                                    <p class="font-semibold text-gray-800">Appel Direct</p>
+                                    <!-- NUMÉRO CONFIRMÉ -->
+                                    <a href="tel:+2250778653698" class="text-gray-600 hover:text-blue-700 transition duration-200 block font-bold text-lg">+225 07 78 65 36 98</a>
+                                </div>
+                            </div>
+
+                            <!-- Lien WhatsApp Cliquable -->
+                            <div class="flex items-start">
+                                <!-- Icône WhatsApp (Vert) -->
+                                <svg class="w-6 h-6 text-[#25D366] mr-3 mt-1" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12.031 2C6.541 2 2.031 6.51 2.031 12c0 1.765.467 3.447 1.341 4.908L2.016 22l4.881-1.284c1.42.793 3.023 1.212 4.134 1.212h.001c5.49 0 9.999-4.51 9.999-10s-4.51-10-10-10zm.001 18c-1.18 0-2.316-.322-3.303-.941l-.237-.142-2.449.645.666-2.433-.162-.257c-.647-1.031-1.004-2.215-1.004-3.472 0-4.551 3.702-8.253 8.254-8.253 2.222 0 4.312.872 5.882 2.443s2.443 3.66 2.443 5.882c0 4.552-3.702 8.254-8.254 8.254zm3.626-5.832c-.199-.099-.199-.159-.395-.295-.199-.138-.773-.385-.898-.429-.123-.046-.265-.022-.387.135-.123.158-.469.616-.576.74-.108.125-.213.139-.396.096-.199-.044-.827-.306-1.571-.968-.583-.519-.974-1.164-1.082-1.359-.108-.194-.01-.3-.082-.423-.075-.123-.021-.295-.15-.555-.123-.263-.245-.252-.397-.252-.152 0-.328.022-.501.226-.172.203-.655.642-.655 1.564 0 .922.673 1.777.768 1.899.096.124 1.328 2.033 3.228 2.868 1.902.836 1.902.559 2.247.559.345 0 .991-.397 1.133-.783.14-.386.14-.716.095-.783-.043-.066-.157-.105-.331-.194z"/></svg>
+                                <div>
+                                    <p class="font-semibold text-gray-800">WhatsApp</p>
+                                    <!-- LIEN WHATSAPP CONFIRMÉ -->
+                                    <a href="https://wa.me/2250778653698?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20chambre%20%C3%A0%20BEST%20RESIDENCE%20BOUAK%C3%89." target="_blank" class="text-gray-600 hover:text-[#25D366] transition duration-200 block font-medium">Réserver via WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulaire de Demande de Devis -->
+                    <div class="p-8 bg-white rounded-xl shadow-2xl border-r-4 border-main">
+                        <form action="https://formsubmit.co/bestresidence4@gmail.com" method="POST" class="space-y-4">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">Demande de Disponibilité</h3>
+                            
+                            <!-- Champ pour le nom -->
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Nom Complet</label>
+                                <input type="text" id="name" name="Nom" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-main focus:border-main">
+                            </div>
+                            
+                            <!-- Champ pour l'email (très important pour le formulaire) -->
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Votre Adresse Email (pour la réponse)</label>
+                                <input type="email" id="email" name="Email" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-main focus:border-main">
+                            </div>
+
+                            <!-- Champ pour les dates -->
+                            <div>
+                                <label for="date" class="block text-sm font-medium text-gray-700">Dates de Séjour (Approximatif)</label>
+                                <input type="text" id="date" name="Dates_Souhaitees" placeholder="Ex: Du 15 au 18 mars" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-main focus:border-main">
+                            </div>
+                            
+                            <!-- Champ pour le message -->
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700">Type de Chambre souhaité et Message</label>
+                                <textarea id="message" name="Message" rows="4" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-main focus:border-main"></textarea>
+                            </div>
+
+                            <!-- Champ caché pour la redirection après succès -->
+                            <input type="hidden" name="_next" value="https://votresite.com/merci.html">
+                            
+                            <!-- Champ caché pour définir le sujet de l'email -->
+                            <input type="hidden" name="_subject" value="Nouvelle Demande de Réservation - BEST RESIDENCE BKE">
+                            
+                            <button type="submit" class="w-full py-3 bg-main text-white font-semibold rounded-lg shadow-md hover:bg-main-light transition duration-300">
+                                Demander une Réservation
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de Page (Footer) -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- À Propos -->
+                <div>
+                    <h4 class="text-xl font-bold mb-4 text-yellow-400">BEST RESIDENCE</h4>
+                    <p class="text-gray-400 text-sm">Votre résidence de choix à Bouaké. Profitez du meilleur rapport qualité-prix pour un séjour sans souci.</p>
+                </div>
+                <!-- Liens Rapides -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 border-b border-gray-700 pb-1">Navigation</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#accueil" class="text-gray-400 hover:text-white transition duration-200">Accueil</a></li>
+                        <li><a href="#galerie" class="text-gray-400 hover:text-white transition duration-200">Galerie Photos</a></li>
+                        <li><a href="#tarifs" class="text-gray-400 hover:text-white transition duration-200">Tarifs des Chambres</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition duration-200">Contact & Réservation</a></li>
+                    </ul>
+                </div>
+                <!-- Informations Légales -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 border-b border-gray-700 pb-1">Infos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-200">Politique de Confidentialité</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition duration-200">Conditions de Réservation</a></li>
+                    </ul>
+                </div>
+                <!-- Suivez-nous -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4 border-b border-gray-700 pb-1">Réseaux Sociaux</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-blue-500 transition duration-200">
+                            <!-- Icône Facebook -->
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.876v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.77-1.63 1.563V12h3.04l-.48 3.097h-2.56v6.987C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z"/></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-pink-500 transition duration-200">
+                            <!-- Icône Instagram -->
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.747.01 3.692.053 1.05.048 1.777.237 2.457.564.662.327 1.258.775 1.84 1.357.584.583 1.032 1.18 1.357 1.84.327.68.515 1.407.564 2.457.043.945.053 1.262.053 3.692s-.01 2.747-.053 3.692c-.048 1.05-.237 1.777-.564 2.457-.327.662-.775 1.258-1.357 1.84-.583.584-1.18 1.032-1.84 1.357-.68.327-1.407.515-2.457.564-.945.043-1.262.053-3.692.053s-2.747-.01-3.692-.053c-1.05-.048-1.777-.237-2.457-.564-.662-.327-1.258-.775-1.84-1.357-.584-.583-1.18-1.032-1.84-1.357-.327-.68-.515-1.407-.564-2.457C2.01 15.315 2 15 2 12.315s.01-2.747.053-3.692c.048-1.05.237-1.777.564-2.457.327-.662.775-1.258 1.357-1.84.583-.584 1.18-1.032 1.84-1.357.68-.327 1.407-.515 2.457-.564C9.315 2.01 9.632 2 12.315 2zm0 2.164c-2.348 0-2.618.009-3.532.051-1.026.046-1.57.232-1.996.447-.468.239-.838.566-1.207.935s-.696.739-.935 1.207c-.215.426-.401.97-.447 1.996-.042.914-.051 1.184-.051 3.532s.009 2.618.051 3.532c.046 1.026.232 1.57.447 1.996.239.468.566.838.935 1.207s.739.696 1.207.935c.426.215.97.401 1.996.447 1.026.046 2.383.054 3.532.054s2.43-.008 3.532-.054c1.026-.046 1.57-.232 1.996-.447-.239-.468-.566-.838-.935-1.207s-.696-.739-1.207-.935c-.426-.215-.97-.401-1.996-.447-1.026-.046-2.383-.054-3.532-.054zm0 3.864c-1.821 0-3.3 1.479-3.3 3.3s1.479 3.3 3.3 3.3 3.3-1.479 3.3-3.3-1.479-3.3-3.3-3.3zm0 5.48c-.732 0-1.328-.596-1.328-1.328s.596-1.328 1.328-1.328 1.328.596 1.328 1.328-.596 1.328-1.328 1.328zm5.727-8.991c.642 0 1.164-.522 1.164-1.164s-.522-1.164-1.164-1.164-1.164.522-1.164 1.164.522 1.164 1.164 1.164z" clip-rule="evenodd"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-8 pt-6 border-t border-gray-700 text-center">
+                <p class="text-sm text-gray-500">&copy; 2024 BEST RESIDENCE BOUAKÉ. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>
